@@ -1,0 +1,17 @@
+{
+  "name": "NEXNOTE — Catatan & Database",
+  "short_name": "NEXNOTE",
+  "description": "Catatan dan database pribadi by Niffzz",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050d1d",
+  "theme_color": "#06152d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
